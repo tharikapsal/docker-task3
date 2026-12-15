@@ -1,0 +1,10 @@
+services:
+  nginx:
+    build: .
+    image: custom-nginx-task3:latest
+    container_name: nginx-task3
+    ports:
+      - "80:80"
+    volumes:
+      - /var/opt/nginx:/usr/share/nginx/html:ro
+    restart: unless-stopped

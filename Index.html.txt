@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Docker Task 3</title>
+</head>
+<body>
+<h1>Welcome to My Custom Nginx Server!</h1>
+<p>Deployed using Docker Compose on AWS EC2.</p>
+</body>
+</html>
